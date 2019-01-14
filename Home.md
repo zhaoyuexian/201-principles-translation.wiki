@@ -60,8 +60,9 @@ Welcome to the 201-principles-translation wiki!
     就可以分配合适的资源给高优先级的组件进行编码、单元测试，这样测试人员就能更加高效的利用测试时间，避免中间时间的浪费。
     重要组件集成测试还有许多外围的配合组件需要开发，此时测试人员可以搭建临时脚手架程序模拟其他尚未开发完成的组件。
 
-* 13. instrument your softare
+## 13. instrument your softare
     软件测试过程中，软件为何出错往往很难发现原因。一个方法是： 给软件加入内部命令，该命令能够报告软件trace、异常状态，调用过程等信息。
     当然，如果你的debug系统提供了这种能力，不要再手工添加了。
 
-* 14. analyze causes for errors
+## 14. analyze causes for errors
+
