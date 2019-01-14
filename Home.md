@@ -77,4 +77,23 @@ Welcome to the 201-principles-translation wiki!
     当发现一个问题的时候，要从根本上了解这个问题发生的根源，而不是为了解决这个case而加入一些你个人认为可以解决问题的方法。
     原因： 1） 加入的快速解决方法并不一定能在所有case下都work 2） 问题加入了更复杂的维度，导致软件可维护性更差。
 
-## 
+## Prerelease Errors yield Postrelease errors
+    先前发生bug比较多的组件在后续的迭代中会大概率产生bug。经验数据已经足以证明这一结论。
+    对于这种模块，最好是抛弃替代，从头再来。 
+
+## the Older A Program, the More Difficult it is to Maintain
+    软件系统历史越久越会变得越来越难以维护。需求在不停的变更，原先的系统架构可能早已不再适应新的需求，当新的需求提出时，
+    后序需求的实现会变得非常之困难。
+
+## renovate the worst first
+    相比较于从新开始，一个更为不那么痛苦的方法是：对最糟糕的组件部分进行重新设计和编码。最糟糕的组件消耗了大部分的维护资 
+    源。
+
+## Maintenance causes more errors than development
+    软件维护过程中会引入比开发初期多的多的错误bug。有报告别名：新的改动中的约20%--50%的引入了更多的错误。
+
+## Regression Test after every change
+    回归测试是在一个改动之后将所有的原先已经测试过的Feature重新跑一边。但是大部分人会绕过回归测试因为他们认为他们的改动
+    不会带来影响。比如一个bug的修改、新的Feature的增加、性能的优化等等。我们必须对我们的修改进行测试，但这还不够，我们必 
+    须对所有的功能进行回归，以确保软件各项功能的正常，不会引入将旧有功能带入深渊。
+
