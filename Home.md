@@ -65,4 +65,16 @@ Welcome to the 201-principles-translation wiki!
     当然，如果你的debug系统提供了这种能力，不要再手工添加了。
 
 ## analyze causes for errors
+    当我们检测到错误时，需要做两件事：
+    1） 分析出问题原因
+    2） 修复它
+    3） 将该错误传播出去，避免其他人犯同样的错误，降低错误发生概率
+    错误应当在发现问题的初期尽量彻底消灭，这样时间成本才是最低的。
 
+## If it ain't broke, don't fix it
+
+## Fix Problems, not Symptoms.
+    当发现一个问题的时候，要从根本上了解这个问题发生的根源，而不是为了解决这个case而加入一些你个人认为可以解决问题的方法。
+    原因： 1） 加入的快速解决方法并不一定能在所有case下都work 2） 问题加入了更复杂的维度，导致软件可维护性更差。
+
+## 
